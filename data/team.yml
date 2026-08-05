@@ -3,32 +3,24 @@ title   : GeoCAT Staff
 members  :
 
 
-  - name        : PHILIP CHMIELOWIEC
-    designation : Software Engineer
-    ncaruname   : philipc
-    githubuname : philipc2
-
   - name        : ORHAN EROGLU
     designation : Software Engineer
-    ncaruname   : oero
+    impactname  : orhan-eroglu
     githubuname : erogluorhan
-
-  - name        : KATELYN FITZGERALD
-    designation : Software Engineer
-    ncaruname   : katelynw
-    githubuname : kafitzgerald
-
-  - name        : JULIA KENT
-    designation : Software Engineer
-    ncaruname   : jkent
-    githubuname : jukent
 
   - name        : CORA Y. SCHNECK
     designation : Software Engineer
-    ncaruname   : cschneck
+    impactname  : cora-schneck
     githubuname : cyschneck
 
-  - name        : ANISSA ZACHARIAS
+  - name        : CHRISTOPHER DUPUIS
     designation : Software Engineer
-    ncaruname   : anissaz
-    githubuname : anissa111
+    githubuname : cmdupuis3
+
+  - name        : SAM EVANS
+    designation : Software Engineer
+    githubuname : Sevans711
+
+  - name        : DYLAN NELSON
+    designation : Software Engineer
+    githubuname : dylannelson
